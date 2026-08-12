@@ -16,7 +16,7 @@ const choice = {
   },
   paper: {
     name: "Paper",
-    img: "https://www.smythson.com/dw/image/v2/BCQH_PRD/on/demandware.static/-/Sites-sm4-master-catalog/default/dwbd42dbba/images/greyBG/1019137_w_s1.png?sw=800&sh=800&q=100"
+    img: "https://m.media-amazon.com/images/I/51zKYuKFOeL._AC_UF894,1000_QL80_.jpg"
   }
 }
 function App() {
